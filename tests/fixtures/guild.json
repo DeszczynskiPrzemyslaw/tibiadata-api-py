@@ -1,0 +1,889 @@
+{
+  "guild": {
+    "name": "Rebels",
+    "world": "Nevia",
+    "logo_url": "https://static.tibia.com/images/guildlogos/Rebels.gif",
+    "description": "",
+    "guildhalls": [
+      {
+        "name": "Warriors' Guildhall",
+        "world": "Nevia",
+        "paid_until": "2026-12-18"
+      }
+    ],
+    "active": true,
+    "founded": "2021-12-07",
+    "open_applications": false,
+    "homepage": "",
+    "in_war": false,
+    "disband_date": "",
+    "disband_condition": "",
+    "players_online": 13,
+    "players_offline": 81,
+    "members_total": 94,
+    "members_invited": 0,
+    "members": [
+      {
+        "name": "Chivolli",
+        "title": "",
+        "rank": "Leader",
+        "vocation": "Elite Knight",
+        "level": 819,
+        "joined": "2024-12-12",
+        "status": "offline"
+      },
+      {
+        "name": "Jacos",
+        "title": "",
+        "rank": "Leader",
+        "vocation": "Master Sorcerer",
+        "level": 1715,
+        "joined": "2026-10-04",
+        "status": "online"
+      },
+      {
+        "name": "Kie Is Back",
+        "title": "The beast slayer",
+        "rank": "Leader",
+        "vocation": "Elite Knight",
+        "level": 1744,
+        "joined": "2021-12-07",
+        "status": "offline"
+      },
+      {
+        "name": "Kohaminha",
+        "title": "Bezzakolak",
+        "rank": "Leader",
+        "vocation": "Elder Druid",
+        "level": 1932,
+        "joined": "2022-04-08",
+        "status": "online"
+      },
+      {
+        "name": "Sai Oh",
+        "title": "",
+        "rank": "Leader",
+        "vocation": "Elder Druid",
+        "level": 1644,
+        "joined": "2025-02-23",
+        "status": "online"
+      },
+      {
+        "name": "Skyriit",
+        "title": "",
+        "rank": "Leader",
+        "vocation": "Elite Knight",
+        "level": 651,
+        "joined": "2025-10-14",
+        "status": "offline"
+      },
+      {
+        "name": "Vuvvex",
+        "title": "Najlepszy Kumpelek",
+        "rank": "Leader",
+        "vocation": "Royal Paladin",
+        "level": 1881,
+        "joined": "2022-12-18",
+        "status": "online"
+      },
+      {
+        "name": "Arwiell",
+        "title": "",
+        "rank": "Hero",
+        "vocation": "Elite Knight",
+        "level": 1293,
+        "joined": "2023-04-16",
+        "status": "online"
+      },
+      {
+        "name": "Arwmonk",
+        "title": "Arwiell",
+        "rank": "Hero",
+        "vocation": "Exalted Monk",
+        "level": 894,
+        "joined": "2025-06-26",
+        "status": "offline"
+      },
+      {
+        "name": "Bayesha",
+        "title": "",
+        "rank": "Veteran",
+        "vocation": "Elder Druid",
+        "level": 1288,
+        "joined": "2023-04-16",
+        "status": "online"
+      },
+      {
+        "name": "Krakowski Smog",
+        "title": "",
+        "rank": "Veteran",
+        "vocation": "Elder Druid",
+        "level": 1700,
+        "joined": "2022-12-18",
+        "status": "offline"
+      },
+      {
+        "name": "Pizzabuddy",
+        "title": "",
+        "rank": "Veteran",
+        "vocation": "Elite Knight",
+        "level": 948,
+        "joined": "2023-11-15",
+        "status": "offline"
+      },
+      {
+        "name": "Sir Kekumber",
+        "title": "",
+        "rank": "Veteran",
+        "vocation": "Master Sorcerer",
+        "level": 1606,
+        "joined": "2024-10-30",
+        "status": "offline"
+      },
+      {
+        "name": "Ultimate Zoodoo",
+        "title": "",
+        "rank": "Veteran",
+        "vocation": "Royal Paladin",
+        "level": 2053,
+        "joined": "2026-01-17",
+        "status": "offline"
+      },
+      {
+        "name": "Cropper Phale",
+        "title": "",
+        "rank": "Marksman",
+        "vocation": "Royal Paladin",
+        "level": 1779,
+        "joined": "2026-11-19",
+        "status": "offline"
+      },
+      {
+        "name": "Gango Big Boy",
+        "title": "",
+        "rank": "Marksman",
+        "vocation": "Royal Paladin",
+        "level": 1209,
+        "joined": "2026-03-24",
+        "status": "offline"
+      },
+      {
+        "name": "Maya Leya",
+        "title": "",
+        "rank": "Marksman",
+        "vocation": "Elite Knight",
+        "level": 1461,
+        "joined": "2024-07-30",
+        "status": "offline"
+      },
+      {
+        "name": "Miss Petetoo",
+        "title": "",
+        "rank": "Marksman",
+        "vocation": "Elite Knight",
+        "level": 1369,
+        "joined": "2024-11-29",
+        "status": "offline"
+      },
+      {
+        "name": "Rurouni Yau",
+        "title": "",
+        "rank": "Marksman",
+        "vocation": "Elite Knight",
+        "level": 1179,
+        "joined": "2022-09-30",
+        "status": "offline"
+      },
+      {
+        "name": "Seymour Blood",
+        "title": "Goldfish",
+        "rank": "Marksman",
+        "vocation": "Master Sorcerer",
+        "level": 1665,
+        "joined": "2023-11-15",
+        "status": "offline"
+      },
+      {
+        "name": "Silivren",
+        "title": "Sillen",
+        "rank": "Marksman",
+        "vocation": "Royal Paladin",
+        "level": 1602,
+        "joined": "2025-02-16",
+        "status": "offline"
+      },
+      {
+        "name": "Sir Corius",
+        "title": "",
+        "rank": "Marksman",
+        "vocation": "Royal Paladin",
+        "level": 1297,
+        "joined": "2023-04-16",
+        "status": "offline"
+      },
+      {
+        "name": "Anti Druid",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Elder Druid",
+        "level": 1413,
+        "joined": "2024-10-30",
+        "status": "offline"
+      },
+      {
+        "name": "Babsi",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Master Sorcerer",
+        "level": 1092,
+        "joined": "2023-04-17",
+        "status": "offline"
+      },
+      {
+        "name": "Fafry",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Elder Druid",
+        "level": 1268,
+        "joined": "2025-02-17",
+        "status": "offline"
+      },
+      {
+        "name": "Jatey",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Elder Druid",
+        "level": 1158,
+        "joined": "2026-01-25",
+        "status": "offline"
+      },
+      {
+        "name": "Miitta",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Royal Paladin",
+        "level": 1162,
+        "joined": "2024-12-06",
+        "status": "offline"
+      },
+      {
+        "name": "Pan Siocher",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Elder Druid",
+        "level": 1240,
+        "joined": "2025-02-16",
+        "status": "offline"
+      },
+      {
+        "name": "Rafau De Maged",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Master Sorcerer",
+        "level": 1735,
+        "joined": "2025-03-22",
+        "status": "offline"
+      },
+      {
+        "name": "Rocktoy",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Royal Paladin",
+        "level": 1497,
+        "joined": "2024-10-16",
+        "status": "offline"
+      },
+      {
+        "name": "Rogue Luffy",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Royal Paladin",
+        "level": 999,
+        "joined": "2026-08-27",
+        "status": "offline"
+      },
+      {
+        "name": "Xonay",
+        "title": "",
+        "rank": "Warrior",
+        "vocation": "Royal Paladin",
+        "level": 1218,
+        "joined": "2023-10-27",
+        "status": "offline"
+      },
+      {
+        "name": "Babyrave",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Royal Paladin",
+        "level": 1071,
+        "joined": "2025-03-13",
+        "status": "offline"
+      },
+      {
+        "name": "Biedne Zycie Monka",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Exalted Monk",
+        "level": 1051,
+        "joined": "2026-06-14",
+        "status": "offline"
+      },
+      {
+        "name": "Crante",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Master Sorcerer",
+        "level": 1116,
+        "joined": "2025-12-04",
+        "status": "offline"
+      },
+      {
+        "name": "Doom Zeby",
+        "title": "Value focused",
+        "rank": "Guardian",
+        "vocation": "Royal Paladin",
+        "level": 1492,
+        "joined": "2025-07-29",
+        "status": "offline"
+      },
+      {
+        "name": "Fontsu",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Master Sorcerer",
+        "level": 883,
+        "joined": "2025-11-08",
+        "status": "offline"
+      },
+      {
+        "name": "Neyyk",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Master Sorcerer",
+        "level": 1113,
+        "joined": "2026-02-21",
+        "status": "offline"
+      },
+      {
+        "name": "No Primal Ek",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Elite Knight",
+        "level": 1277,
+        "joined": "2026-11-19",
+        "status": "offline"
+      },
+      {
+        "name": "Pan Pietrucha",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Elite Knight",
+        "level": 839,
+        "joined": "2022-01-09",
+        "status": "offline"
+      },
+      {
+        "name": "Pixel Mag",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Master Sorcerer",
+        "level": 1197,
+        "joined": "2025-01-28",
+        "status": "offline"
+      },
+      {
+        "name": "Plele",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Royal Paladin",
+        "level": 1213,
+        "joined": "2024-09-07",
+        "status": "offline"
+      },
+      {
+        "name": "Rick Ricky",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Master Sorcerer",
+        "level": 1354,
+        "joined": "2025-10-18",
+        "status": "offline"
+      },
+      {
+        "name": "Semirek",
+        "title": "",
+        "rank": "Guardian",
+        "vocation": "Elite Knight",
+        "level": 1626,
+        "joined": "2023-04-26",
+        "status": "offline"
+      },
+      {
+        "name": "Aradilon The Mage",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 925,
+        "joined": "2023-12-25",
+        "status": "offline"
+      },
+      {
+        "name": "Ayooros",
+        "title": "",
+        "rank": "One",
+        "vocation": "Royal Paladin",
+        "level": 1056,
+        "joined": "2023-12-06",
+        "status": "online"
+      },
+      {
+        "name": "Babsek",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 717,
+        "joined": "2026-11-17",
+        "status": "offline"
+      },
+      {
+        "name": "Ben Sage",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 1151,
+        "joined": "2025-01-26",
+        "status": "offline"
+      },
+      {
+        "name": "Bu Bus",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 1296,
+        "joined": "2026-04-25",
+        "status": "offline"
+      },
+      {
+        "name": "Bunnytrack",
+        "title": "",
+        "rank": "One",
+        "vocation": "Royal Paladin",
+        "level": 731,
+        "joined": "2025-07-19",
+        "status": "offline"
+      },
+      {
+        "name": "Cebularz Wojtek",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 1356,
+        "joined": "2026-04-24",
+        "status": "offline"
+      },
+      {
+        "name": "Celso",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elder Druid",
+        "level": 1840,
+        "joined": "2024-09-04",
+        "status": "offline"
+      },
+      {
+        "name": "Doctor Rise",
+        "title": "",
+        "rank": "One",
+        "vocation": "Royal Paladin",
+        "level": 418,
+        "joined": "2024-07-22",
+        "status": "offline"
+      },
+      {
+        "name": "Emporio Cabani",
+        "title": "",
+        "rank": "One",
+        "vocation": "Royal Paladin",
+        "level": 597,
+        "joined": "2024-05-26",
+        "status": "offline"
+      },
+      {
+        "name": "Gzbek",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 1618,
+        "joined": "2026-05-01",
+        "status": "offline"
+      },
+      {
+        "name": "Hi Damoon",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 1364,
+        "joined": "2026-03-22",
+        "status": "offline"
+      },
+      {
+        "name": "Janchy",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 839,
+        "joined": "2023-11-14",
+        "status": "offline"
+      },
+      {
+        "name": "Kafkacoli",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 1129,
+        "joined": "2025-02-13",
+        "status": "offline"
+      },
+      {
+        "name": "Kamikaze Text",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 1302,
+        "joined": "2026-04-03",
+        "status": "offline"
+      },
+      {
+        "name": "Krasnyy",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 920,
+        "joined": "2025-01-26",
+        "status": "online"
+      },
+      {
+        "name": "Lil Rach",
+        "title": "",
+        "rank": "One",
+        "vocation": "Royal Paladin",
+        "level": 1102,
+        "joined": "2025-04-26",
+        "status": "offline"
+      },
+      {
+        "name": "Pogram chwile",
+        "title": "Granat",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 671,
+        "joined": "2026-11-04",
+        "status": "offline"
+      },
+      {
+        "name": "Poltora Kilogramik Elite",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 1601,
+        "joined": "2024-03-25",
+        "status": "offline"
+      },
+      {
+        "name": "Radyer",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 1782,
+        "joined": "2025-09-22",
+        "status": "online"
+      },
+      {
+        "name": "Relani Ek",
+        "title": "",
+        "rank": "One",
+        "vocation": "Knight",
+        "level": 400,
+        "joined": "2024-12-02",
+        "status": "offline"
+      },
+      {
+        "name": "Rise Res",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 431,
+        "joined": "2024-10-28",
+        "status": "offline"
+      },
+      {
+        "name": "Seymour Bolts",
+        "title": "",
+        "rank": "One",
+        "vocation": "Royal Paladin",
+        "level": 868,
+        "joined": "2026-03-02",
+        "status": "offline"
+      },
+      {
+        "name": "Shiiin",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 1100,
+        "joined": "2025-10-26",
+        "status": "offline"
+      },
+      {
+        "name": "Sir Cruelty",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elite Knight",
+        "level": 1506,
+        "joined": "2025-11-02",
+        "status": "offline"
+      },
+      {
+        "name": "Swieta Krowa",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 1147,
+        "joined": "2025-12-21",
+        "status": "online"
+      },
+      {
+        "name": "Wamphyr",
+        "title": "",
+        "rank": "One",
+        "vocation": "Master Sorcerer",
+        "level": 1401,
+        "joined": "2026-04-12",
+        "status": "online"
+      },
+      {
+        "name": "Yamoxy",
+        "title": "",
+        "rank": "One",
+        "vocation": "Elder Druid",
+        "level": 932,
+        "joined": "2026-02-05",
+        "status": "offline"
+      },
+      {
+        "name": "Darkness Ankou",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Royal Paladin",
+        "level": 1023,
+        "joined": "2022-12-18",
+        "status": "offline"
+      },
+      {
+        "name": "Ensorcelless Seraphine",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Knight",
+        "level": 610,
+        "joined": "2022-09-11",
+        "status": "offline"
+      },
+      {
+        "name": "Fluffy Lamaa",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Sorcerer",
+        "level": 500,
+        "joined": "2023-12-29",
+        "status": "offline"
+      },
+      {
+        "name": "Gran Pilin",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Elite Knight",
+        "level": 984,
+        "joined": "2022-12-18",
+        "status": "offline"
+      },
+      {
+        "name": "Jatey Reborn",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Elder Druid",
+        "level": 720,
+        "joined": "2025-12-23",
+        "status": "offline"
+      },
+      {
+        "name": "Maclaim",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Master Sorcerer",
+        "level": 916,
+        "joined": "2023-07-26",
+        "status": "offline"
+      },
+      {
+        "name": "Nathic",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Druid",
+        "level": 671,
+        "joined": "2023-01-28",
+        "status": "offline"
+      },
+      {
+        "name": "Sally Perrea",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Royal Paladin",
+        "level": 1231,
+        "joined": "2023-06-17",
+        "status": "offline"
+      },
+      {
+        "name": "Small Inconvenience",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Elite Knight",
+        "level": 1057,
+        "joined": "2023-09-03",
+        "status": "offline"
+      },
+      {
+        "name": "Stary Dobry Urs",
+        "title": "",
+        "rank": "Legacy",
+        "vocation": "Exalted Monk",
+        "level": 134,
+        "joined": "2025-04-09",
+        "status": "offline"
+      },
+      {
+        "name": "Dethanatos",
+        "title": "",
+        "rank": "New",
+        "vocation": "Exalted Monk",
+        "level": 1018,
+        "joined": "2026-10-17",
+        "status": "offline"
+      },
+      {
+        "name": "Gango Big Heals",
+        "title": "",
+        "rank": "New",
+        "vocation": "Elder Druid",
+        "level": 1074,
+        "joined": "2026-07-16",
+        "status": "offline"
+      },
+      {
+        "name": "Maxtache",
+        "title": "",
+        "rank": "New",
+        "vocation": "Royal Paladin",
+        "level": 864,
+        "joined": "2026-11-13",
+        "status": "offline"
+      },
+      {
+        "name": "Nonstop Mielonka",
+        "title": "",
+        "rank": "New",
+        "vocation": "Elite Knight",
+        "level": 652,
+        "joined": "2026-10-29",
+        "status": "online"
+      },
+      {
+        "name": "Professior",
+        "title": "",
+        "rank": "New",
+        "vocation": "Elder Druid",
+        "level": 1168,
+        "joined": "2026-10-28",
+        "status": "offline"
+      },
+      {
+        "name": "Totalny meczennik",
+        "title": "",
+        "rank": "New",
+        "vocation": "Royal Paladin",
+        "level": 1280,
+        "joined": "2026-10-28",
+        "status": "offline"
+      },
+      {
+        "name": "Valabardo",
+        "title": "",
+        "rank": "New",
+        "vocation": "Elder Druid",
+        "level": 945,
+        "joined": "2026-09-22",
+        "status": "offline"
+      },
+      {
+        "name": "Vexxler",
+        "title": "",
+        "rank": "New",
+        "vocation": "Elite Knight",
+        "level": 1195,
+        "joined": "2026-10-17",
+        "status": "offline"
+      },
+      {
+        "name": "Xer im",
+        "title": "",
+        "rank": "New",
+        "vocation": "Royal Paladin",
+        "level": 497,
+        "joined": "2026-11-12",
+        "status": "online"
+      },
+      {
+        "name": "Yanq",
+        "title": "",
+        "rank": "New",
+        "vocation": "Exalted Monk",
+        "level": 971,
+        "joined": "2026-10-18",
+        "status": "offline"
+      },
+      {
+        "name": "Zirrx",
+        "title": "",
+        "rank": "New",
+        "vocation": "Elite Knight",
+        "level": 296,
+        "joined": "2026-10-29",
+        "status": "offline"
+      },
+      {
+        "name": "Zunir",
+        "title": "",
+        "rank": "New",
+        "vocation": "Royal Paladin",
+        "level": 1872,
+        "joined": "2026-08-21",
+        "status": "offline"
+      }
+    ],
+    "invites": null
+  },
+  "information": {
+    "api": {
+      "version": 5,
+      "release": "5.1.0",
+      "commit": "b3abf3738c00b20c80e5cfde132df849cf2767b4"
+    },
+    "timestamp": "2026-11-29T16:33:58Z",
+    "tibia_urls": [
+      "https://www.tibia.com/community/?subtopic=guilds&page=view&GuildName=rebels"
+    ],
+    "status": {
+      "http_code": 200
+    }
+  }
+}

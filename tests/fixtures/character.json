@@ -1,0 +1,45 @@
+{
+  "character": {
+    "character": {
+      "name": "Pishzinho",
+      "sex": "male",
+      "title": "None",
+      "unlocked_titles": 22,
+      "vocation": "Royal Paladin",
+      "level": 549,
+      "achievement_points": 313,
+      "world": "Nevia",
+      "residence": "Darashia",
+      "houses": [
+        {
+          "name": "Stonehome Flats, Flat 01",
+          "town": "Edron",
+          "paid": "2026-11-30",
+          "houseid": 52010
+        }
+      ],
+      "guild": {
+        "name": "Mi To Rybka",
+        "rank": "Wladca Nurtu"
+      },
+      "last_login": "2026-11-29T14:29:51Z",
+      "account_status": "Premium Account",
+      "comment": ""
+    },
+    "account_information": {}
+  },
+  "information": {
+    "api": {
+      "version": 5,
+      "release": "5.1.0",
+      "commit": "b3abf3738c00b20c80e5cfde132df849cf2767b4"
+    },
+    "timestamp": "2026-11-29T16:34:55Z",
+    "tibia_urls": [
+      "https://fansiteapi.tibia.com/api/v1/CharacterData/GetCharacter/pishzinho"
+    ],
+    "status": {
+      "http_code": 200
+    }
+  }
+}

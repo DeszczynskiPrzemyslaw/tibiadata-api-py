@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tibiadata-api-py"
+description = "A Python library for interacting with the TibiaData API."
+authors = [{name = "Przemysław Deszczyński"}]
+version = "1.0.0"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2",
+    "requests>=2.22",
+    "requests-cache>=1.2.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["tibia_data_api", "tibia_data_api.*"]
+
+[tool.setuptools.package-data]
+tibia_data_api = ["py.typed"]

@@ -1,0 +1,327 @@
+{
+  "guilds": {
+    "world": "Nevia",
+    "active": [
+      {
+        "name": "Ashram",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Astral Horizon",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Astral_Horizon.gif",
+        "description": "Astral Horizon is a neutral guild welcoming adventurers of all levels and backgrounds. Beneath our banner, teamwork comes first as we conquer quests, take on challenging hunts, and explore the world together. Whether you're a seasoned veteran or just beginning your journey, you'll always find allies ready to stand by your side. Honor, cooperation, and camaraderie light the path of Astral Horizon."
+      },
+      {
+        "name": "Baedoepa",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Baedoepa.gif",
+        "description": ""
+      },
+      {
+        "name": "Baza Wypadowa",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": "Kiedy nie wiesz o co chodzi.. to chodzi o pieniadze."
+      },
+      {
+        "name": "Beautiful People",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Beautiful_People.gif",
+        "description": "Former Concordian / Oliman guild.\n\nWe're currently inactive. We will come back someday."
+      },
+      {
+        "name": "Bet and Regret",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Bet_and_Regret.gif",
+        "description": "W naszej gildii nie ma przegranych… sa tylko przyszli zwyciezcy.\n\nKrecimy ruletka, rzucamy koscmi i farmimy loot jak w kasynie. RNG jest naszym bogiem, a jackpot czeka na kazdego, kto odwazy sie zagrac.\n\n? Luck • Skill • Loyalty ?"
+      },
+      {
+        "name": "Bez Spiny",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Big Pulls Only",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Big_Pulls_Only.gif",
+        "description": "We seek active players. Guild Hall with everything supplied, training dummies and more. TH and Bosses on the daily. Discord available. ENG/PL .\n\nBig pulls only. Small pulls? Never heard of 'em."
+      },
+      {
+        "name": "Blackrock Bloods",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Blackrock_Bloods.gif",
+        "description": "Witaj Wedrowcze.\n\nJezeli wracasz po latach i chcesz pograc bez spiny\nlubisz sie posmiac w doborowym towarzystwie to ta gildia jest dla Ciebie.\nPomozemy, wspolnie przemierzymy Tibijski swiat.\n\nAplikacja otwarta.\nZapraszamy do wspólnej gry.\nEssassito :D:D"
+      },
+      {
+        "name": "Brakujace Ogniwo Ewolucji",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Brakujace_Ogniwo_Ewolucji.gif",
+        "description": "Gramy w Tibie na luzie i bez spiny — dlatego uczciwie odradzamy dolaczenie, jesli szukasz powaznej, profesjonalnej gildii z planem, dyscyplina i ludzmi, którzy wiedza, co robia.\n\nLiderem jest Piotrek, znany jako Powrotek, czyli czlowiek, który zawsze wraca — najczesciej po cialo. Oficjalnie dowodzi on, ale wszyscy wiedza, ze zza kulis stery trzyma chytry i przebiegly Michal, znany jako Inzynier Hela."
+      },
+      {
+        "name": "Brasilia Amarela",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Brasilia_Amarela.gif",
+        "description": "Brasilia Amarela é uma guild criada por jogadores brasileiros no servidor Nevia (EU), focada em hunts em grupo, cooperação e progressão no Tibia.\nApesar da origem BR, todos os jogadores são bem-vindos, desde que haja respeito e boa convivência.\nNão somos uma guild hardcore, o foco é jogar em equipe, evoluir e se divertir sem pressão.\nPara mais informações, use o nosso canal no Discord: https://discord.gg/rVJra42jdW"
+      },
+      {
+        "name": "Char Bazaar",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Cursed",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": "guild based on truly cursed friendship.\n\n\nAPPLICATIONS CLOSED"
+      },
+      {
+        "name": "Dano Focado",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Dano_Focado.gif",
+        "description": ""
+      },
+      {
+        "name": "Dark Mortals",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": "Hiberna Dark Mortals...\nLegends never die..."
+      },
+      {
+        "name": "De Springplank",
+        "logo_url": "https://static.tibia.com/images/guildlogos/De_Springplank.gif",
+        "description": ""
+      },
+      {
+        "name": "Dies Irae",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Dies_Irae.gif",
+        "description": ""
+      },
+      {
+        "name": "Efszesnascie",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Efszesnascie.gif",
+        "description": "Efszesnascie [F-16] – Eskadra z Nevii!\nSzukasz dobrej ekipy do wspólnego expienia i bossów? Wbijaj do nas!\nBrak spiny, pelne zgranie i wzajemny szacunek.\nRegularne TH, bossy i dostepy.\nWlasny kanal na Discordzie.\nSzanujemy prywatny czas, ale jak lecimy, to lecimy!\nSzukamy aktywnych i pozytywnych graczy, którzy chca rozwijac postacie w dobrym towarzystwie.\n\nChcesz dolaczyc? Napisz do lidera lub vice na priv albo zlóz aplikacje na stronie gildii.\n\nLECIMY PO SWOJE! F-16"
+      },
+      {
+        "name": "Era Zero",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Era_Zero.gif",
+        "description": "Era Zero to gildia dla wszystkich, jesli wracasz po latach do gry, otrzymasz pomoc. Chetnie robimy questy i dbamy o dobra atmosfere w gildii.  Zapraszamy"
+      },
+      {
+        "name": "Eternal Eclipse",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Eternal_Eclipse.gif",
+        "description": "From the fading embers of the past, a new legend rises. In the wake of the once-great Conquesters, a new order was forged beneath the shadowed sky — Eternal Eclipse. Not merely a guild, but a brotherhood bound by loyalty, perseverance, and the pursuit of glory. Where others falter, we endure. Where darkness spreads, we stand united.\n\n\nWe are recruiting adventurers level 300 and above"
+      },
+      {
+        "name": "Eternally Alive",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Eternally_Alive.gif",
+        "description": ""
+      },
+      {
+        "name": "Fancy Fishers",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": "Hello Fisherman :)\n\nwe are currently not looking for any new members.\n\nFounded: 24.02.2021"
+      },
+      {
+        "name": "Fast and Furious",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Fast_and_Furious.gif",
+        "description": "FAST AND FURIOUS – WITAMY NA POKLADZIE!\nSiema!\nWitamy serdecznie w gildii Fast and Furious! Cieszymy sie, ze jestescie z nami. Stawiamy na dobra atmosfere, wzajemna pomoc, wspólne wyprawy, bossy i konkretna zabawe.\nPamietajcie – gramy jako jedna ekipa, wspieramy sie i szanujemy. Nie liczy sie tylko level, ale przede wszystkim ludzie, z którymi tworzymy te gildie!\nZapnijcie pasy, bo Fast and Furious dopiero sie rozpedza!\nDo zobaczenia!"
+      },
+      {
+        "name": "Fists of Silver",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Fists_of_Silver.gif",
+        "description": "Fists of Silver is a friendly, English-speaking guild centered on community, teamwork, and having a great time together. \n\nWhile our heart and theme are deeply rooted in the Monk tradition, we proudly welcome adventurers of all vocations who share our passion for camaraderie and fun. \n~~ When applying please also fill out this google form:\nhttps://tinyurl.com/Applications-Fists-of-Silver"
+      },
+      {
+        "name": "Gospoda Bubsona",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Gospoda_Bubsona.gif",
+        "description": ""
+      },
+      {
+        "name": "Green Family",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Hispanics",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Hispanics.gif",
+        "description": "Bienvenidos! Somos la comunidad hispana más grande de Nevia. Si buscas un gremio donde la palabra coordinación es un término abstracto, ¡Este es tu lugar! Somos campeones en perdernos, olvidar las pociones y morir de formas ridículas. Contacta con alguno de los lideres para entrar."
+      },
+      {
+        "name": "Hoidsingers",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Invincibles",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Invincibles.gif",
+        "description": "We're invincible like Bruce Willis in the movie \"Invincible\".\nWe're invisible like... well, We're not really invisible.\nWe're bad like the movie \"Attack of the clones\".\nWe're dangerous like a fire in a nursing home."
+      },
+      {
+        "name": "Jotdece Squad",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Jotdece_Squad.gif",
+        "description": "Rekrutacja ---otwarta--- \nWszelkie pytanie mozna kierowac do rekruterów:\n\n-Acreus Irius\n\n-Pearl Violet\n\n-Mnich Glaukos"
+      },
+      {
+        "name": "Kryptonim Bober",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Kryptonim_Bober.gif",
+        "description": "KRYPTONIM Bober to Polska gildia Family & Friends  gdzie liczy sie dobra zabawa. 600+, Dopuszczamy graczy z nizszym poziomem pod warunkiem wykazania sie na Tibijskich szlakach. Jesli chcesz do nas dolaczyc – zloz podanie (bez polskich znakow) i opowiedz cos o sobie:\n- Staz w grze, styl gry (expienie, bossy, beastriary)\n- Co mozesz wniesc do gildii\n- Twoje oczekiwania od nas\n\nWymagamy aktywnosci, szacunku i przestrzegania regulaminu Nevii.\n\nRekrutacja zamknieta do odwolania."
+      },
+      {
+        "name": "Legancko Tego",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Mamba Gang",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Mi To Rybka",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Mi_To_Rybka.gif",
+        "description": "Zapraszamy aktywnych graczy. Najlepiej 200+ mniejsze levele tez mile widziane. PRZESTRZEGAMY ZASAD SERWERA!!! Niedostosowanie sie= kick. Posiadamy wlasny GH z kuklami i wlasny serwer discord. Jesli szukasz ludzi do wspólnej gry tutaj znajdziesz cos dla siebie."
+      },
+      {
+        "name": "Nie Graj Szefa",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Nie_Graj_Szefa.gif",
+        "description": "Gildia dla polskich graczy i milosników RPG!\n\nGramy na luzie, ale razem: wspólne huntingi, questy, bossy i wieczorne wypady po loot. Niewazne, czy dopiero zaczynasz, czy grasz od lat – liczy sie dobra ekipa, pomoc nowym i zero spiny.\n\nSzef gildii streamuje na Kicku – wpadaj na live, pogadaj na czacie i zobacz, jak nie nalezy grac szefa :) \nChcesz dolaczyc? Napisz w grze albo na Discordzie!\nKick: kick.com/bejdi7 \nDiscord: discord.gg/cePBp9Km"
+      },
+      {
+        "name": "Nightriders",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Nightriders.gif",
+        "description": ""
+      },
+      {
+        "name": "Odkrywcy",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Overlord",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Overlord.gif",
+        "description": "Zapraszamy do Overlord.\nWspólna gra w milej atmosferze. \nMile widziana obecnosc na Discord.\n\nRekrutacja 400+"
+      },
+      {
+        "name": "Peaky Blinderss",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Rebels",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Rebels.gif",
+        "description": ""
+      },
+      {
+        "name": "Sami Swoi",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Sami_Swoi.gif",
+        "description": "Szukasz aktywnej Gildii? , a moze wrociles po latach do gry ? jesli masz od 450 do 800 lvl to dobrze trafiles!\nZapraszamy do Nas , Wspólne questy , dostepy,  Bossy, luzna atmosfera aktywny Discord .\n\nAplikuj do nas, napisz kilka slów o sobie ."
+      },
+      {
+        "name": "Shinigami",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Silent Keepers",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Silent_Keepers.gif",
+        "description": ""
+      },
+      {
+        "name": "Smierdzi Jak Duzy",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Spectrum",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Spectrum.gif",
+        "description": "Neutral guild with sentiment.\n\nWe don't have time for wars and conflicts.\n\n#NaSpokojnie"
+      },
+      {
+        "name": "Stammtisch",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Stammtisch.gif",
+        "description": "Wir sind eine aktive deutsche Guilde, die gerne den ein oder anderen Abend an unserem digitalem Stammtisch versackt. Jeder ist Willkommen - ob Veteran oder Anfänger - um gemeinsam zu leveln, questen, bossen oder in einer gemütlichen Runde zu quatschen.\n\nAuf unserer Homepage findet ihr alle Infos zum Stammtisch. Bewerbungen über unsere Homepage landen direkt auf unserem Discord."
+      },
+      {
+        "name": "Straw Hats",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Straw_Hats.gif",
+        "description": ""
+      },
+      {
+        "name": "Tawerna Balcerek",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Terror Spartakus",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Terror_Spartakus.gif",
+        "description": ""
+      },
+      {
+        "name": "The Happy Chef",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "The Last Journey",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "The sovereigns",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Toxic",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Treasurehold",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Unbalanced Akademia",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Unbalanced Family",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Unbalanced_Family.gif",
+        "description": "To co dla innych jest niezrownowazeniem, dla nas jest rownowaga. Hail Unbalanced Family! Nevia Claims System respect. Aktywnosc na DC jest wymogiem koniecznym. lvl 400+"
+      },
+      {
+        "name": "Unlimited",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Unlimited.gif",
+        "description": ""
+      },
+      {
+        "name": "Vila do Chaves",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Wieczny Plomien",
+        "logo_url": "https://static.tibia.com/images/community/default_logo.gif",
+        "description": ""
+      },
+      {
+        "name": "Wilczki",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Wilczki.gif",
+        "description": ""
+      },
+      {
+        "name": "Wolna Kanaba",
+        "logo_url": "https://static.tibia.com/images/guildlogos/Wolna_Kanaba.gif",
+        "description": "Gildia przyjaznie nastawiona do wszystkich :) Same luzaki :) Mamy GH w Port Hope (kolo statku) i NPC z jedzeniem :D Ogolnie zawsze jest spoko :)\nGildia NIE robi qestow. ogólnie tylko chillujemy :)"
+      }
+    ],
+    "formation": null
+  },
+  "information": {
+    "api": {
+      "version": 5,
+      "release": "5.1.0",
+      "commit": "b3abf3738c00b20c80e5cfde132df849cf2767b4"
+    },
+    "timestamp": "2026-11-29T16:34:54Z",
+    "tibia_urls": [
+      "https://www.tibia.com/community/?subtopic=guilds&world=Nevia"
+    ],
+    "status": {
+      "http_code": 200
+    }
+  }
+}

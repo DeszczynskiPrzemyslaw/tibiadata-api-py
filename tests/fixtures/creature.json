@@ -1,0 +1,52 @@
+{
+  "creature": {
+    "name": "Defilers",
+    "race": "defiler",
+    "image_url": "https://static.tibia.com/images/library/defiler.gif",
+    "description": "It is unknown whether the thing known as Defiler is a variant of the ordinary slime or if it is the elder form of the said creature. Although they share numerous characteristics, the Defiler is by far more powerful and dangerous. Since the Defiler is often found accompanied by some kind of demon, it is theorised that the greater slime is possibly not even native to our world. It is assumed that some life form brought it here from the demons' realm of existence. Still, just like the common slimes, it shares the love for humid places of decay and darkness and like its smaller variant it does not care about living or dead as long as it is organic when it comes to eating habits. When the slime is seen as a symbol of poison and decay, those characteristics cannot be overlooked in the Defiler. Its relation to poison and decay also becomes evident in its attributes. A choking stench surrounds the Defiler and it can shoot some parts of itself to infect its victims with poison and decay.",
+    "behaviour": "They are immune to earth damage and cannot be paralysed. Moreover, they are strong against energy and ice damage. On the other hand, they are weak against fire damage. These creatures can neither be summoned nor convinced. In addition, they are able to sense invisible creatures.",
+    "hitpoints": 3650,
+    "immune": [
+      "earth"
+    ],
+    "strong": [
+      "energy",
+      "ice"
+    ],
+    "weakness": [
+      "fire"
+    ],
+    "healed": null,
+    "be_paralysed": false,
+    "be_summoned": false,
+    "summoned_mana": 0,
+    "be_convinced": false,
+    "convinced_mana": 0,
+    "see_invisible": true,
+    "experience_points": 3700,
+    "is_lootable": true,
+    "loot_list": [
+      "demonic essence",
+      "globs of acid slime",
+      "globs of tar",
+      "gold coins",
+      "platinum coins",
+      "soul orbs"
+    ],
+    "featured": false
+  },
+  "information": {
+    "api": {
+      "version": 5,
+      "release": "5.1.0",
+      "commit": "b3abf3738c00b20c80e5cfde132df849cf2767b4"
+    },
+    "timestamp": "2026-11-29T16:34:56Z",
+    "tibia_urls": [
+      "https://www.tibia.com/library/?subtopic=creatures&race=defiler"
+    ],
+    "status": {
+      "http_code": 200
+    }
+  }
+}
