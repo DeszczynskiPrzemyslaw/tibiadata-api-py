@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DeszczynskiPrzemyslaw/tibiadata-api-py/main/assets/tibiadatalogo.png" alt="TibiaData logo" width="100" height="100">
+  <img src="https://raw.githubusercontent.com/DeszczynskiPrzemyslaw/tibiadata-api-py/main/assets/tibiadatalogo.png" alt="TibiaData logo" width="100">
   &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/DeszczynskiPrzemyslaw/tibiadata-api-py/main/assets/pythonlogo.png" alt="Python logo" width="100" height="100">
+  <img src="https://raw.githubusercontent.com/DeszczynskiPrzemyslaw/tibiadata-api-py/main/assets/pythonlogo.png" alt="Python logo" width="100">
 </p>
 
 <h1 align="center">tibiadata-api-py</h1>
